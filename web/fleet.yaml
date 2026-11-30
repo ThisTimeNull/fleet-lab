@@ -1,0 +1,2 @@
+# Fleet이 이 폴더를 어떻게 배포할지 적는 설정 파일
+defaultNamespace: fleet-demo   # 이 폴더의 YAML을 fleet-demo namespace에 넣음 (없으면 만듦)
